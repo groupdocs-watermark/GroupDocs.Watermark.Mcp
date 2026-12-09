@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-watermark/watermark-net-mcp",
   "dockerHubImage": "groupdocs/watermark-net-mcp",
   "testsRepo": "groupdocs-watermark/GroupDocs.Watermark.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-watermark/GroupDocs.Watermark.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Watermark.Mcp", "--yes"],
   "env": {

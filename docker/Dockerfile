@@ -35,7 +35,8 @@ LABEL org.opencontainers.image.title="GroupDocs.Watermark.Mcp" \
       org.opencontainers.image.description="MCP server exposing GroupDocs.Watermark for .NET as AI-callable tools (AddWatermark, AddImageWatermark, SearchWatermarks, RemoveWatermarks, GetDocumentInfo) for Claude, Cursor, GitHub Copilot, and other MCP agents." \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.source="https://github.com/groupdocs-watermark/GroupDocs.Watermark.Mcp" \
-      org.opencontainers.image.url="https://www.nuget.org/packages/GroupDocs.Watermark.Mcp" \
+      org.opencontainers.image.url="https://products.groupdocs.com/watermark/mcp/" \
+      org.opencontainers.image.documentation="https://docs.groupdocs.com/watermark/mcp/" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="Aspose Pty Ltd"
 

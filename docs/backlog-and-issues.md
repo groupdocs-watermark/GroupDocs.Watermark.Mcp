@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Watermark MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.12.0):** `add_watermark`, `add_image_watermark`, `search_watermarks`,
+**Current surface (26.12.1):** `add_watermark`, `add_image_watermark`, `search_watermarks`,
 `remove_watermarks`, `get_document_info`.
 
 ---
